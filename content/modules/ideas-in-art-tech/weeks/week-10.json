@@ -17,5 +17,5 @@
     "assets/images/iat_w10_td_network_running.jpg"
   ],
   "video": "assets/video/iat_w10_arm_swing_viewer_25s.mp4",
-  "references": "[1] Jussi Parikka, talk on media archaeology, ARTD6231, 24 November 2026 (my own notes).\n\n[2] Joseph Plateau, phenakistiscope, 1833.\n\n[3] Erkki Huhtamo on the mutoscope, as discussed in the session."
+  "references": "[1] Jussi Parikka, talk on media archaeology, ARTD6231, 24 November 2026 (my own notes).\n\n[2] Joseph Plateau, phenakistiscope, 1833.\n\n[3] Erkki Huhtamo on the mutoscope, as discussed in the session.\n\n[4] TouchDesigner project file for this work (with the eight images and the click sound): https://github.com/af3333Hy/creattech_websites/releases/tag/w10-life-in-eight-turns"
 }
