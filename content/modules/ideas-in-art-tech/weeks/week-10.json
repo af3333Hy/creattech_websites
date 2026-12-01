@@ -1,13 +1,19 @@
 {
   "week": 10,
-  "title": "",
-  "date": "",
-  "introduction": "",
-  "related_work": "",
-  "method": "",
-  "results_discussion": "",
-  "conclusion_future_work": "",
-  "images": [],
-  "video": "",
-  "references": ""
+  "title": "Life in Eight Turns",
+  "date": "2026-11-24T22:00:00+00:00",
+  "introduction": "Why I went back to an old machine. This week, Jussi Parikka spoke about media archaeology: returning to old, discarded machines to find new ideas, rather than simply assuming that newer is always better. So, I went back to two of them. The first is the phenakistiscope, a rotating disc with slots invented by Joseph Plateau in 1833. The second is the mutoscope from the 1890s, a box where you must turn a handle and then lean in to look.",
+  "related_work": "First version: a spinning disc. At first, I simply drew the disc. Using an AI-generated image as a reference, I drew eight figures in Piskel: a crawling baby, a toddler, a child, a teenager, a young man, a middle-aged man, an elderly man with a walking stick, and a man in a wheelchair. I arranged them around the disc, which had eight slots. After the wheelchair, it was the baby’s turn again. Ryan said that in a loop any point can serve as the beginning, and I believe the same applies to a life drawn on a disc. It also reminded me of the riddle of the Sphinx: four legs, two legs, three legs.\n\nI wasn’t pleased watching it turn. It looked like a watch face; it didn’t have the feel of 1833 at all, and the ages changed too quickly to read.",
+  "method": "Second version: a box with a knob. So I combined these two old machines into one viewer. It is a wooden box with a brass front panel. On the left, you can see the disc inside. On the right, there is a small window that displays only one figure at a time. Below the window is a brass knob. With every turn, it makes a ‘click’ and displays the next age. Eight turns make one life.",
+  "results_discussion": "Third version: my arm is the handle. The knob on the screen is still not a real handle. In the last version, I connected the viewer to a webcam in TouchDesigner. A MediaPipe plug-in reads the position of my arm. When I swing my forearm as if turning a crank, the disc ‘clicks’ and moves forward one step. Erkki Huhtamo described the mutoscope as an early interactive machine, and people leaning over it look much like people leaning over their mobile phones today. In my version, the crank has disappeared, but the body still has to do the work.",
+  "conclusion_future_work": "What AI did. Using an AI-generated image as a reference, I drew the eight figures in Piskel. Claude helped me create the viewer image and guided me through building the TouchDesigner network. The MediaPipe plug-in recognises my arm without any coding required. The short script that decides when one swing is finished was written by Claude. I read through the script carefully to understand how it works, and I can adjust its values. The concept, the eight stages and the performance are my own.",
+  "images": [
+    "assets/images/iat_w10_eight_figures_piskel.jpg",
+    "assets/images/iat_w10_v1_disc_eight_slots.jpg",
+    "assets/images/iat_w10_v2_viewer_window_knob.jpg",
+    "assets/images/iat_w10_v3_webcam_reads_arm.jpg",
+    "assets/images/iat_w10_v3_later_age.jpg"
+  ],
+  "video": "assets/video/iat_w10_arm_swing_viewer_25s.mp4",
+  "references": "[1] Jussi Parikka, talk on media archaeology, ARTD6231, 24 November 2026 (my own notes).\n\n[2] Joseph Plateau, phenakistiscope, 1833.\n\n[3] Erkki Huhtamo on the mutoscope, as discussed in the session."
 }
