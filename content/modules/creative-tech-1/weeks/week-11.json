@@ -1,13 +1,19 @@
 {
   "week": 11,
-  "title": "",
-  "date": "",
-  "introduction": "",
-  "related_work": "",
-  "method": "",
-  "results_discussion": "",
-  "conclusion_future_work": "",
-  "images": [],
+  "title": "Two boards, data into TouchDesigner, and a wall made of boxes",
+  "date": "2026-12-04T22:00:00+00:00",
+  "introduction": "Wednesday: showing Alice the project. I showed Alice Project 2 on my laptop with the real board. When I knock on the XIAO board, the data goes to my computer by Bluetooth, and in TouchDesigner the bone breaks and the bricks fall. I explained the three steps to her: knocking the bone, grinding it into powder, and drinking the medicine.\n\nI had wanted to borrow a pressure sensor, but she did not have one. So the XIAO board does this job itself. For the drinking step she lent me a second board. I wrote a small programme for it which reads the tilt angle. When the board tilts more than 45 degrees, it sends one message called ‘drink’. It is not connected to TouchDesigner yet.\n\nWe also agreed on the printing. She would print the mortar about 21 centimetres wide and the pestle about 15 centimetres long, in one colour, grey or brown.",
+  "related_work": "Thursday: the data arrives in TouchDesigner. Boyd started by explaining the whole chain again. The board reads the sensor, a programme turns the data into OSC, Bluetooth carries it, and the laptop makes the picture, because the board has no graphics card. He said that Bluetooth is only the carrier, and OSC is what is inside. The cable can stay for power, and the data still travels by Bluetooth.\n\nThen Arjan showed us the TouchDesigner side. We added an OSC In CHOP and set the port to 9000, the same number as in the Python bridge. All our boards had the same name, so some students received data from another person’s board. We each changed the name in the bridge and in main.cpp and uploaded again.\n\nAfter that he used a Select CHOP to pick one channel, a Math CHOP to make the numbers smaller, and a Lag CHOP to make the movement smooth. Boyd said that the data from a small board jumps a lot, so we should filter it in TouchDesigner.",
+  "method": "Thursday: talking to Boyd. I showed Boyd the whole process and asked him about the drinking step. He liked the idea and said the direction is good, and that I can have a second board for it. He told me to add a summary tab to my website for the 300 words and the four blog numbers. He also said we can borrow a projector from the Media Stores with our student card.",
+  "results_discussion": "Friday: a wall made of boxes. In the picture, the bone is in front of a brick wall. I wanted the real wall to have the same shape, so I bought white cardboard boxes, each one a 15 centimetre cube. The wall is six boxes wide and four boxes high. Behind some places I put one or two more boxes, so that those boxes stand 15 or 30 centimetres forward. In TouchDesigner I laid the bricks again so that they follow the same grid as the boxes. There are 104 bricks now. I used AI to help me with the code for this new brick layout, and I built and glued the real wall by hand.\n\nFolding the boxes was the slow part. Each box is one flat piece of card, and the last panel has to roll inside to lock. At first it took me five or six minutes for one box. I tried glue dots to hold the boxes together, but they were not strong enough. Alice gave me a hot glue gun, and that worked. I built the wall one row at a time and took a photograph after each row.\n\nOn the same day the mortar and the pestle were printed. Alice also gave me a small battery for the board. The connector is a little loose: a steady green light means it is fine, and the blue light means the board is running without a cable. My test bowl was too small to hold the board, so I gave her a new file for a bowl 21 centimetres wide.",
+  "conclusion_future_work": "I booked a projector at the Media Stores and will collect it on Monday. Then I can project onto the real wall for the first time. The boxes stand at three different depths, so I expect that the picture will need some correction for each depth. I also need to test the grinding sound with the printed mortar, and the drinking step when the big bowl arrives. The show is on Thursday.",
+  "images": [
+    "assets/images/ct1_w11_box_flat_blank.jpg",
+    "assets/images/ct1_w11_wall_first_layer.jpg",
+    "assets/images/ct1_w11_hot_glue_gun.jpg",
+    "assets/images/ct1_w11_printed_mortar_pestle_battery.jpg",
+    "assets/images/ct1_w11_wall_four_layers_done.jpg"
+  ],
   "video": "",
-  "references": ""
+  "references": "[1] Alice, one-to-one support, ARTD6232, 2 December 2026 (my own recording and notes).\n\n[2] Boyd and Arjan, ARTD6232 session, 3 December 2026 (my own recording and notes).\n\n[3] Alice, ARTD6232 session and Media Stores introduction, 4 December 2026 (my own recording and notes)."
 }
