@@ -1,13 +1,15 @@
 {
   "week": 11,
-  "title": "",
-  "date": "",
-  "introduction": "",
-  "related_work": "",
-  "method": "",
-  "results_discussion": "",
-  "conclusion_future_work": "",
-  "images": [],
+  "title": "Ghosts of the Sea",
+  "date": "2026-12-01T22:00:00+00:00",
+  "introduction": "The theme was a political poster. I started with two plans. The first came from the fear in the painting The Scream. While I was planning this work I also thought of the disposable vape I had worked on this semester, so I had the idea of making a poster about pollution of the land and pollution of the sea.\n\nIn the Week 11 lecture on low-tech political art, Ryan showed Yoko Ono's Add Colour (Refugee Boat). It is beautiful to look at, but it is about something heavy that happens at sea. My poster works in a similar way.",
+  "related_work": "For the land, I wanted to start from the battery, in an abstract style, with the feeling of The Scream. For the sea, I wanted a beautiful style, a little like Impressionism, and I started from plastic, because many vape shells are also made of plastic. White plastic waste matters most here: a plastic bag looks very much like a jellyfish, and many sea animals swallow it and suffocate.",
+  "method": "I collected material for both plans and found that I liked the style and the idea of the sea plan more, so I made that one, and added the text afterwards. The poster has only a little text; most of it is what I drew myself.",
+  "results_discussion": "From a distance they look like jellyfish in the sea. Up close they are white plastic waste. A lot of pollution like this is unconscious: people do it without noticing. And for the animals in the sea, the plastic is something beautiful but dangerous.",
+  "conclusion_future_work": "I drew the whole poster by hand, because I cannot let AI finish my work for me. AI gave me reference images, including an extended version of my picture. I used these only as references and then drew everything again myself. For me it was a way to dig for inspiration.",
+  "images": [
+    "assets/images/iat_w11_ghosts_of_the_sea_poster.jpg"
+  ],
   "video": "",
-  "references": ""
+  "references": "[1] Ryan Bishop, lecture on low-tech political art, ARTD6231, 1 December 2026.\n\n[2] Yoko Ono, Add Colour (Refugee Boat), as shown in the lecture.\n\n[3] Edvard Munch, The Scream, 1893.\n\n[4] Jimeng AI (reference images only). https://jimeng.jianying.com/"
 }
